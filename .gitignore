@@ -1,0 +1,6 @@
+e-ducation/data/
+e-ducation/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.egg-info/
+e-ducation.zip
