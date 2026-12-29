@@ -1,0 +1,15 @@
+e-Ducation v7 — Project Notes
+============================
+
+Priority Work Items:
+- Payment system (M-Pesa Vodacom sandbox/live verification, e-Mola aggregator, reconciliation, payouts)
+- Login & authentication (registration, email/phone OTP verification delivery via SMTP/SMS, session/login flow)
+
+Run Server:
+  cd e-ducation && .venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8001
+
+Demo Account:
+  Email:    demo@e-ducation.mz
+  Phone:    +258840000000
+  Password: demo1234
+  Balance:  500 demo credits

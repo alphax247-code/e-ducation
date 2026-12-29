@@ -1,0 +1,5 @@
+# Replace with your domain. Caddy gets the HTTPS certificate; browsers require HTTPS for camera access.
+school.example.com {
+	encode gzip
+	reverse_proxy 127.0.0.1:8080
+}
